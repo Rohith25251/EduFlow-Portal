@@ -1,0 +1,51 @@
+export const dummyData = {
+  students: [
+    { id: 1, name: "John Doe", studentId: "S001", email: "john@university.edu", major: "Computer Science", year: 2, cgpa: 3.8, completedCredits: 45, totalCredits: 120 },
+    { id: 2, name: "Alice Smith", studentId: "S002", email: "alice@university.edu", major: "Mathematics", year: 3, cgpa: 3.9, completedCredits: 75, totalCredits: 120 },
+    { id: 4, name: "Emma Wilson", studentId: "S004", email: "emma@university.edu", major: "Computer Science", year: 4, cgpa: 3.5, completedCredits: 105, totalCredits: 120 },
+    { id: 5, name: "Charlie Brown", studentId: "S005", email: "charlie@university.edu", major: "Mathematics", year: 2, cgpa: 3.4, completedCredits: 42, totalCredits: 120 },
+    { id: 6, name: "Rohith", studentId: "S006", email: "rohith@university.edu", major: "Computer Science", year: 1, cgpa: 3.8, completedCredits: 12, totalCredits: 120 },
+  ],
+  instructors: [
+    { id: 1, name: "Dr. Alan Turing", instructorId: "I001", email: "turing@university.edu", department: "Computer Science", role: "Professor" },
+    { id: 2, name: "Dr. Emmy Noether", instructorId: "I002", email: "noether@university.edu", department: "Mathematics", role: "Associate Professor" },
+    { id: 3, name: "Dr. Richard Feynman", instructorId: "I003", email: "feynman@university.edu", department: "Physics", role: "Professor" },
+  ],
+  courses: [
+    { id: 1, code: "CS101", name: "Programming Fundamentals", credits: 3, instructorId: 1, schedule: "Mon/Wed 10AM", capacity: 30, enrolled: 25, semester: "Fall 2024", department: "Computer Science", syllabus: "Introduction to programming using Python. Covers variables, loops, functions, and basic data structures." },
+    { id: 2, code: "CS201", name: "Data Structures", credits: 4, instructorId: 1, schedule: "Tue/Thu 2PM", capacity: 25, enrolled: 20, semester: "Fall 2024", department: "Computer Science", syllabus: "Advanced data structures including trees, graphs, and hash tables. Algorithm analysis and complexity." },
+    { id: 3, code: "MATH101", name: "Calculus I", credits: 4, instructorId: 2, schedule: "Mon/Wed/Fri 9AM", capacity: 40, enrolled: 35, semester: "Fall 2024", department: "Mathematics", syllabus: "Limits, derivatives, and integrals of single variable functions." },
+    { id: 4, code: "MATH201", name: "Linear Algebra", credits: 3, instructorId: 2, schedule: "Tue/Thu 11AM", capacity: 30, enrolled: 28, semester: "Fall 2024", department: "Mathematics", syllabus: "Vector spaces, matrices, linear transformations, and eigenvalues." },
+    { id: 5, code: "PHYS101", name: "General Physics I", credits: 4, instructorId: 3, schedule: "Mon/Wed 1PM", capacity: 50, enrolled: 45, semester: "Fall 2024", department: "Physics", syllabus: "Classical mechanics including kinematics, dynamics, and energy." },
+    { id: 6, code: "CS301", name: "Database Systems", credits: 3, instructorId: 1, schedule: "Fri 10AM-1PM", capacity: 25, enrolled: 15, semester: "Fall 2024", department: "Computer Science", syllabus: "Relational databases, SQL, normalization, and transaction management." },
+    { id: 7, code: "PHYS201", name: "Quantum Mechanics", credits: 4, instructorId: 3, schedule: "Tue/Thu 9AM", capacity: 20, enrolled: 12, semester: "Fall 2024", department: "Physics", syllabus: "Wave functions, Schrodinger equation, and quantum states." },
+    { id: 8, code: "MATH301", name: "Real Analysis", credits: 4, instructorId: 2, schedule: "Mon/Wed 3PM", capacity: 20, enrolled: 10, semester: "Fall 2024", department: "Mathematics", syllabus: "Rigorous treatment of calculus, sequences, and series." },
+  ],
+  enrollments: [
+    { id: 1, studentId: 1, courseId: 1, attendance: 92, assignmentsAvg: 88, midterm: 85, final: 90, overallGrade: "A", status: "Pass", progress: 85 },
+    { id: 2, studentId: 1, courseId: 2, attendance: 88, assignmentsAvg: 82, midterm: 78, final: 85, overallGrade: "B+", status: "Pass", progress: 70 },
+    { id: 3, studentId: 1, courseId: 6, attendance: 95, assignmentsAvg: 90, midterm: 88, final: 92, overallGrade: "A", status: "Pass", progress: 60 },
+    { id: 4, studentId: 2, courseId: 3, attendance: 98, assignmentsAvg: 95, midterm: 92, final: 96, overallGrade: "A+", status: "Pass", progress: 90 },
+    { id: 5, studentId: 2, courseId: 4, attendance: 94, assignmentsAvg: 89, midterm: 86, final: 91, overallGrade: "A", status: "Pass", progress: 80 },
+    { id: 6, studentId: 3, courseId: 5, attendance: 75, assignmentsAvg: 65, midterm: 60, final: 68, overallGrade: "C", status: "Pass", progress: 50 },
+    { id: 7, studentId: 4, courseId: 1, attendance: 85, assignmentsAvg: 80, midterm: 75, final: 82, overallGrade: "B", status: "Pass", progress: 75 },
+    { id: 8, studentId: 5, courseId: 3, attendance: 70, assignmentsAvg: 55, midterm: 50, final: 58, overallGrade: "D", status: "At Risk", progress: 40 },
+    { id: 9, studentId: 6, courseId: 1, attendance: 85, assignmentsAvg: 0, midterm: 0, final: 0, overallGrade: "N/A", status: "Enrolled", progress: 45 },
+    { id: 10, studentId: 6, courseId: 2, attendance: 90, assignmentsAvg: 0, midterm: 0, final: 0, overallGrade: "N/A", status: "Enrolled", progress: 30 },
+  ],
+  assignments: [
+    { id: 1, courseId: 1, title: "Basic Syntax Exercises", dueDate: "2024-09-15", maxScore: 100, weight: 10 },
+    { id: 2, courseId: 1, title: "Functions and Loops", dueDate: "2024-10-01", maxScore: 100, weight: 10 },
+    { id: 3, courseId: 1, title: "Data Structures Project", dueDate: "2024-10-20", maxScore: 100, weight: 10 },
+    { id: 4, courseId: 2, title: "LinkedList Implementation", dueDate: "2024-09-20", maxScore: 100, weight: 15 },
+    { id: 5, courseId: 3, title: "Differentiation Problem Set", dueDate: "2024-09-18", maxScore: 100, weight: 10 },
+    { id: 6, courseId: 6, title: "SQL Queries Lab", dueDate: "2024-10-10", maxScore: 100, weight: 15 },
+    { id: 7, courseId: 6, title: "Normalization Assignment", dueDate: "2024-10-25", maxScore: 100, weight: 15 },
+    { id: 8, courseId: 4, title: "Matrix Multiplication Quiz", dueDate: "2024-09-25", maxScore: 100, weight: 10 },
+  ],
+  announcements: [
+    { id: 1, courseId: 1, instructorId: 1, title: "Midterm Exam Date", content: "The midterm exam will be held on Oct 25th in Room 302.", date: "2024-10-01" },
+    { id: 2, courseId: 2, instructorId: 1, title: "Project Guidelines", content: "Final project guidelines have been uploaded to the course materials.", date: "2024-10-05" },
+    { id: 3, courseId: 3, instructorId: 2, title: "Tutor Availability", content: "Teaching assistants are available every Tuesday for extra help.", date: "2024-09-10" },
+  ]
+};
